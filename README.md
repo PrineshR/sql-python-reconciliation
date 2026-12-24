@@ -7,6 +7,7 @@ A small practice project using made-up (synthetic) staff numbers. It shows how t
 - `sql/reconcile_headcount.sql` — A SQL query that compares raw staging headcount and FTE against a summary table.
 - `src/generate_synthetic_data.py` — A Python script that creates a small local test database with an intentional mismatch.
 - `src/run_reconciliation.py` — A Python script that runs the checks and writes a report to `reports/reconciliation.md`.
+- `databricks/bronze_to_silver_reconciliation.py` — Reference PySpark reconciliation sketch (synthetic data; not executed by the local SQLite runner).
 
 ## How to run it on your computer
 
