@@ -1,4 +1,4 @@
-# SQL & Python Reconciliation Demo
+# SQL & Python Reconciliation
 
 A small practice project using made-up (synthetic) staff numbers. It shows how to check data before publishing a report—catching duplicate records, invalid FTE values, and mismatches between raw data and summary tables.
 
